@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Under Construction</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Animation for the blinking text */
+    @keyframes blink {
+      0%, 50%, 100% { opacity: 1; }
+      25%, 75% { opacity: 0; }
+    }
+
+    .blink {
+      animation: blink 1s infinite;
+    }
+
+    /* Animation for rotating gear */
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    .rotate {
+      animation: rotate 3s linear infinite;
+    }
+  </style>
+</head>
+<body class="bg-gray-900 flex items-center justify-center h-screen text-white">
+
+  <div class="text-center space-y-6">
+    <!-- Rotating Gear Animation -->
+    <div class="mx-auto w-24 h-24 border-8 border-yellow-500 border-t-transparent rounded-full rotate"></div>
+
+    <!-- Under Construction Text -->
+    <h1 class="text-5xl font-bold blink">Website Under Construction</h1>
+
+    <!-- Subtext -->
+    <p class="text-gray-300 text-lg">We are working hard to launch soon!</p>
+  </div>
+
+</body>
+</html>
